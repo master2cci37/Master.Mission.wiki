@@ -1,7 +1,7 @@
 # Master.Mission
 ## Application Web de gestion de frais de déplacement
 
-### Plateforme de travail+ : *.NET C# 4.*
+### Plateforme de travail : *.NET C# 4.*
  
 * [Participer](Participer)
 * [Pré-requis](Pré-requis)
