@@ -5,7 +5,7 @@
  
 * [Participer](Participer)
 * [Pré-requis](Pré-requis)
-* [Normes-proposées](Normes proposées)
+* [Normes proposées](Normes proposées)
 
 La solution est composée des projets :
 
